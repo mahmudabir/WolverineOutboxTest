@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/.SolutionItems/">
+    <File Path=".gitignore" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="WebApp/WebApp.csproj" />
+</Solution>
