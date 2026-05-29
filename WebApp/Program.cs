@@ -28,9 +28,9 @@ builder.Host.UseWolverine(opts =>
     codeGen.TypeLoadMode = TypeLoadMode.Dynamic;
     var programAssembly = typeof(Program).Assembly;
     opts.ApplicationAssembly = programAssembly;
-    
+
     opts.UnknownMessageBehavior = UnknownMessageBehavior.DeadLetterQueue;
-    
+
     opts.ServiceLocationPolicy = ServiceLocationPolicy.NotAllowed;
     opts.CodeGeneration.AlwaysUseServiceLocationFor<AppDbContext>();
 
