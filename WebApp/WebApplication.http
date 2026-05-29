@@ -4,3 +4,14 @@ GET {{WebApplication_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+POST {{WebApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+Content-Type: application/json
+
+{
+    "id": 0,
+    "summary": "Sunny"
+}
+
+###
